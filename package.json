@@ -20,7 +20,7 @@
   "author": "Heam",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^3.114.14"
+    "wrangler": "^4.59.3"
   },
   "dependencies": {
     "@cloudflare/workers-types": "^4.0.0"
